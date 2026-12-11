@@ -1,0 +1,8 @@
+.app-layout {
+  min-height: 100vh;
+  background: #04131d;
+}
+
+.main-content {
+  flex: 1;
+}

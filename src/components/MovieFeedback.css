@@ -1,0 +1,79 @@
+.movie-feedback {
+  padding: 0 14px 14px;
+  color: #e2e8f0;
+}
+
+.feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.feedback-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #475569;
+  border-radius: 9999px;
+  background: transparent;
+  color: #cbd5e1;
+  padding: 7px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.feedback-button:hover,
+.feedback-button.is-active {
+  border-color: #38bdf8;
+  background: #0c4a6e;
+  color: white;
+}
+
+.comment-form {
+  display: flex;
+  gap: 6px;
+}
+
+.comment-form input {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  background: #0f172a;
+  color: white;
+  padding: 8px;
+  font-size: 13px;
+}
+
+.comment-form button {
+  border: 0;
+  border-radius: 6px;
+  background: #0284c7;
+  color: white;
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+.comment-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.comment-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  list-style: none;
+}
+
+.comment-list li {
+  border-left: 2px solid #0284c7;
+  padding-left: 9px;
+  font-size: 13px;
+}
+
+.comment-list p {
+  margin-top: 3px;
+  overflow-wrap: anywhere;
+}
