@@ -1,37 +1,64 @@
-# React + Vite
+# TP2 React - Application Disney
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Application React proposant une interface de films Disney, une connexion utilisateur, une liste de tâches et des détails pour chaque film.
 
-Currently, two official plugins are available:
+## Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Page d'accueil
+- Connexion utilisateur
+- Liste et recherche de films
+- Fiche détaillée d'un film
+- Profil utilisateur
+- Gestion d'une TodoList
 
-## React Compiler
+## Captures d'écran
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Page d'accueil
 
-## Expanding the ESLint configuration
+![Page d'accueil](src/screenshots/acceuil.PNG)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Connexion
 
-## 📸 Captures d'écran
+![Page de connexion](src/screenshots/login.PNG)
 
-### 🔐 Page de Connexion
+### Liste des films
 
-![Page de connexion](./screenshots/login.png)
-![Page de connexion](./screenshots/testlogin.png)
+![Liste des films](src/screenshots/listeFilms.PNG)
 
-### 🏠 Liste des Films Disney
+### Recherche de films
 
-![Liste des films](./screenshots/acceuil.png)
-![Liste des films](./screenshots/listFilms.png)
+![Test de recherche](src/screenshots/testRechercher.PNG)
 
-### 🎥 Détails du Film et Trailer
+### Détails d'un film
 
-![Détails du film](./screenshots/details.png)
+![Détails du film](src/screenshots/details.PNG)
 
-### 🎥 Détails du Film et Trailer
+### Profil
 
-![To do List](./screenshots/todoListAjout.png)
-![To do List](./screenshots/todoListSupprimer.png)
+![Profil utilisateur](src/screenshots/profil.PNG)
+
+### TodoList
+
+![Ajout d'une tâche](src/screenshots/todoListAjout.PNG)
+
+![Suppression d'une tâche](src/screenshots/todoListSupprimer.PNG)
+
+### Tests de connexion
+
+![Test de connexion](src/screenshots/testlogin.PNG)
+
+## Technologies
+
+- React
+- Vite
+- React Router
+- Tailwind CSS
+- DaisyUI
+- React Icons
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
